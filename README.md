@@ -13,15 +13,7 @@ Ahmedabad, India · English, Hindi, Gujarati
 
 ---
 
-I build production AI agents and the Java, .NET, Python and React services around them. I have spent 8 years across mobile and enterprise systems, and my recent work is on payroll and tax platforms used by 100K+ active users, working directly with client and partner engineering teams and contributing to technical decisions. Outside work I research and teach quantum computing, and I build side projects about sharing responsibility safely between people and AI.
-
-<div align="center">
-
-| 8 years | 100K+ | ~150,000 | 40+ |
-|:---:|:---:|:---:|:---:|
-| mobile and enterprise engineering | active admin-level users served | clients affected by a tax-system migration | tax-data aggregates unified in one tool |
-
-</div>
+I build production AI agents and the Java, .NET, Python and React services around them. I have spent 8 years across mobile and enterprise systems, and my recent work is on payroll and tax platforms, working directly with client and partner engineering teams and contributing to technical decisions. Outside work I research and teach quantum computing, and I build side projects about sharing responsibility safely between people and AI.
 
 ## What I work on
 
@@ -39,14 +31,14 @@ I build production AI agents and the Java, .NET, Python and React services aroun
 
 **Full stack and AI (2025 to present)**
 - Built two Python AI agents (LangSmith): one recommends the best times to run automations, the other summarises data several ways for the UI.
-- Owned service plumbing for automation features in .NET and Java Spring Boot, and led delivery discussions for a 100K+ active admin-level user base.
+- Owned service plumbing for automation features in .NET and Java Spring Boot, and led delivery discussions.
 - Delivered an AI summary service with insights, seasonal trends and forecasting.
-- Migrated jurisdiction-specific, rule-based tax systems from COBOL to Java Spring Boot in a 6-person team, affecting about 150,000 clients.
-- Built Python and MongoDB tooling (with an AI copilot) that converts SQL queries into Mongo aggregates, so support teams get one merged CSV across 40+ tax-data aggregates.
+- Migrated jurisdiction-specific, rule-based tax systems from COBOL to Java Spring Boot in a 6-person team.
+- Built Python and MongoDB tooling (with an AI copilot) that converts SQL queries into Mongo aggregates, so support teams get one merged CSV report.
 - Handled year-end support and release fixes with full testing.
 
 **React Native (2021 to 2024)**
-- Delivered a white-label wellness app with Apple HealthKit integration across 40+ Agile sprints, used by about 25K people through hospital and practitioner partnerships.
+- Delivered a white-label wellness app with Apple HealthKit integration across 40+ Agile sprints, distributed through hospital and practitioner partnerships.
 - Owned features end to end and handled an app merger and multi-client distribution.
 
 ### Junior Software Engineer &nbsp;·&nbsp; Jul 2019 to Jun 2021
